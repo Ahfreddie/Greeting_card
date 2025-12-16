@@ -1,6 +1,6 @@
 body {
   font-family: Arial, snas-serif;
-  padding: 40px;
+  padding: 1.5rem; /* to scale according to user's font size, to adapt across devices and accessibility settings */
   text-align: center;
   background-color: #fecdaa;
 }
@@ -85,4 +85,17 @@ section:target {
 
 section:hover {
   transform: scale(1.1);
+}
+
+@media (max-width: 480px) {
+  .card:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-links {
+    flex-direction: column;
+    gap: 10px;
+  }
 }
