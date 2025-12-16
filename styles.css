@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, snas-serif;
+  padding: 40px;
+  text-align: center;
+  background-color: #fecdaa;
+}
+
+.card {
+  background-color: #fcffeb;
+  max-width: 400px;
+  padding: 40px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #281100;
+  transition: transform 0.3s, background-color 0.3s ease,
+    box-shadow 0.3s ease-in;
+}
+
+.card:hover {
+  background-color: #fafac6;
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px #fd710d;
+  /* So the shadow turns into a glow */
+}
+
+h1::before {
+  content: "✨ ";
+}
+
+h1::after {
+  content: " 🤩";
+}
+
+.message {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.card-links {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.card-links a {
+  text-decoration: none;
+  font-size: 1em;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: #fafac6;
+  background-color: #3b3843;
+  transition: background-color 0.3s ease, color 0.3 ease;
+}
+
+.card-links a:hover {
+  background-color: #cbffad;
+  color: #3b3843;
+}
+
+.card-links a:active {
+  background-color: #3b3843;
+}
+
+.card-links a:focus {
+  outline: 2px solid #ebeb1e;
+}
+
+.card-links a:visited {
+  /* color: #fec49a; */
+}
+
+section {
+  margin: 20px auto;
+  max-width: 600px;
+  background-color: #f8fff4;
+  padding: 20px;
+  border-radius: 10px;
+  display: none;
+  transition: transform 0.3s ease;
+}
+
+section:target {
+  display: block;
+}
+
+section:hover {
+  transform: scale(1.1);
+}
